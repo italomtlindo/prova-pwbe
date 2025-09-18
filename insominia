@@ -1,0 +1,362 @@
+type: collection.insomnia.rest/5.0
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1755785032014
+  modified: 1755785032014
+  description: ""
+collection:
+  - name: Biblioteca
+    meta:
+      id: fld_b9ebdf63492d409691312a18deaa3eba
+      created: 1755785837824
+      modified: 1755785837824
+      sortKey: -1755785837824
+      description: ""
+    children:
+      - name: usuarios
+        meta:
+          id: fld_0a6eeed497e04865a5444d94122020b7
+          created: 1755785875875
+          modified: 1756389371735
+          sortKey: -1755785875875
+          description: ""
+      - name: livros
+        meta:
+          id: fld_b359c002fe914ec58259f061b4ecd6e3
+          created: 1756389400315
+          modified: 1756389400315
+          sortKey: -1756389400315
+          description: ""
+  - name: Escola
+    meta:
+      id: fld_e085319e275343828cc6a05de483f0a5
+      created: 1756992624448
+      modified: 1756992624448
+      sortKey: -1756992624449
+      description: ""
+    children:
+      - name: Professores
+        meta:
+          id: fld_3f5cc1fcfe51461aaf6ab9b714af6acc
+          created: 1756992633301
+          modified: 1756992633301
+          sortKey: -1756992633301
+          description: ""
+      - name: turmas
+        meta:
+          id: fld_969373ba0c154ec89d7a3eec373aab5d
+          created: 1756993292326
+          modified: 1756993292326
+          sortKey: -1756993292326
+          description: ""
+      - name: disciplinas
+        meta:
+          id: fld_4f95e1ebdfaa44bf9d009b3564fc922b
+          created: 1756993509434
+          modified: 1756993509434
+          sortKey: -1756993509434
+          description: ""
+      - name: aulas
+        meta:
+          id: fld_e6a68f38c63d4b0eaaffddf274a22eac
+          created: 1756993715875
+          modified: 1756993715875
+          sortKey: -1756993715875
+          description: ""
+      - name: hotel
+        meta:
+          id: fld_7e941a610cde41f2a4af361c4f5bd815
+          created: 1757608402202
+          modified: 1757608402202
+          sortKey: -1757608402202
+          description: ""
+  - name: loja
+    meta:
+      id: fld_fa1af3844124474b9e7d91e06ce8d5dd
+      created: 1758197909100
+      modified: 1758197909100
+      sortKey: -1758197909100
+      description: ""
+    children:
+      - name: produtos
+        meta:
+          id: fld_d1f90a87ddcd49b6bb36d2c54d3cc54f
+          created: 1758199661854
+          modified: 1758199661854
+          sortKey: -1758199661854
+          description: ""
+        children:
+          - url: http://localhost:3000/produtos/123
+            name: buscar
+            meta:
+              id: req_21e68697eb5c449cb5a4bc628d90d8c6
+              created: 1758199977166
+              modified: 1758200677297
+              isPrivate: false
+              description: ""
+              sortKey: -1758199977166
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto
+            name: cadastrar
+            meta:
+              id: req_720cad89dbf44c80bef28289dc18b4af
+              created: 1758199983902
+              modified: 1758203159235
+              isPrivate: false
+              description: ""
+              sortKey: -1758199983902
+            method: POST
+            body:
+              mimeType: application/json
+              text: |2-
+                 {
+                        "id":"12345",
+                        "nome_pedido":"frf",
+                        "preco_pedido":"79,00rfrf",
+                        "quantidade_pedido":"rfr"
+                        
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produtos/12345
+            name: apagar
+            meta:
+              id: req_ed7173637b954b298d9869435218e038
+              created: 1758199985541
+              modified: 1758203388170
+              isPrivate: false
+              description: ""
+              sortKey: -1758199985541
+            method: DELETE
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/produto/123
+            name: alterar
+            meta:
+              id: req_573d8466189944678dc8e372c50000a8
+              created: 1758199987066
+              modified: 1758203542786
+              isPrivate: false
+              description: ""
+              sortKey: -1758199987066
+            method: PATCH
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nome_pedido":"moletom"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: pedidos
+        meta:
+          id: fld_a4c484cde1704a59b1b25d849e59ff6d
+          created: 1758199691022
+          modified: 1758199691022
+          sortKey: -1758199691022
+          description: ""
+        children:
+          - url: http://localhost:3000/pedidos
+            name: listar
+            meta:
+              id: req_462d7ad286634219be8d864e0ab95ec9
+              created: 1758200075769
+              modified: 1758202529275
+              isPrivate: false
+              description: ""
+              sortKey: -1758200075769
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedido
+            name: cadastrar
+            meta:
+              id: req_ac733f8ae9f14e4881940ad37e12477a
+              created: 1758200077443
+              modified: 1758203730222
+              isPrivate: false
+              description: ""
+              sortKey: -1758200077443
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                        "id":"123456",
+                        "nome_pedido":"blusa",
+                        "quantidade_pedido":"4",
+                        "data":"2025-03-03",
+                        "status_pedido":"pendente"
+                        
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/pedido
+            name: atualizar
+            meta:
+              id: req_75bb5bd4cda74594888d5e249ece4dfd
+              created: 1758200080221
+              modified: 1758204051489
+              isPrivate: false
+              description: ""
+              sortKey: -1758200080221
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	 "id":"123456",
+                	"nome_pedido":"mesa"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: clientes
+        meta:
+          id: fld_8609021320ed474a81ee103629c0691a
+          created: 1758199703258
+          modified: 1758199703258
+          sortKey: -1758199703258
+          description: ""
+        children:
+          - url: http://localhost:3000/clientes/999999
+            name: buscar
+            meta:
+              id: req_627325109cef44dc8fe4e1897f6bf679
+              created: 1758200169405
+              modified: 1758205417691
+              isPrivate: false
+              description: ""
+              sortKey: -1758200169405
+            method: GET
+            headers:
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:3000/cliente
+            name: cadastrar
+            meta:
+              id: req_f2b8a1293dcf4d7d9c7b0d0ab1047a11
+              created: 1758200174274
+              modified: 1758204723586
+              isPrivate: false
+              description: ""
+              sortKey: -1758200174274
+            method: POST
+            body:
+              mimeType: application/json
+              text: |2-
+                 {
+                        "id":"1274",
+                        "nome_cliente":"robson bachiin",
+                        "email_cliente":"robson@gmail.com",
+                        "cpf":"9999899",
+                        "telefone_cliente":"98765-4321",
+                        "endereco_cliente":"rua 1"
+                    }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: User-Agent
+                value: insomnia/11.6.1
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1755785044004
+    modified: 1755785044004
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1755785043844
+    modified: 1755785043844
+    isPrivate: false
